@@ -33,6 +33,7 @@ target
 opencode-dev
 RELEASE_REVIEW.md
 logs/
+.wrangler/
 *.bun-build
 tsconfig.tsbuildinfo
 /artifacts/
